@@ -1,6 +1,11 @@
 # MICHELANGELO
-![](https://www.google.com/imgres?imgurl=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F3%2F3b%2FDaniele_ricciardelli_da_Volterra%252C_ritratto_di_michelangelo.JPG&imgrefurl=https%3A%2F%2Fpt.wikipedia.org%2Fwiki%2FMichelangelo&tbnid=exJHlz48S7VIDM&vet=12ahUKEwjD4PbXvIvqAhV4BLkGHSY6BIIQMygIegUIARCzAQ..i&docid=-bekDO49y8Z5QM&w=1704&h=2748&q=michelangelo&ved=2ahUKEwjD4PbXvIvqAhV4BLkGHSY6BIIQMygIegUIARCzAQ)
+![Foto](https://static.todamateria.com.br/upload/mi/ch/michelangelopintor-cke.jpg)
 ## Nascimento: 06/03/1475
 ## Falecimento: 18/02/1564
-
+### Obra 1 - David, 1501–1504. Galleria dell'Accademia, Florença
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/David_von_Michelangelo.jpg/250px-David_von_Michelangelo.jpg)
+### Obra 2 - Retrato de Michelangelo, c, 1553. Museu Teyler, Haarlem
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Michelango_Portrait_by_Volterra.jpg/360px-Michelango_Portrait_by_Volterra.jpg)
+### Obra 3 - A criação de Adão. Capela Sistina
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/The_Creation_of_Adam.jpg/640px-The_Creation_of_Adam.jpg)
 
