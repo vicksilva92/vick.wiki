@@ -1,1 +1,3 @@
-Welcome to the vick wiki!
+Bem vindo às páginas dos artistas:
+
+
