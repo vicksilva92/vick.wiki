@@ -1,3 +1,5 @@
+Bem vindo às páginas dos artistas modernistas:
+
 [Anita Malfatti](https://github.com/leosbraga/puc_gerproj_w001/wiki/Anita-Malfatti)
 
 [Diego Rivera](https://github.com/leosbraga/puc_gerproj_w001/wiki/Diego-Rivera)
