@@ -1,7 +1,8 @@
 # MICHELANGELO
+### escola artística: Renascimento
 ![Foto](https://static.todamateria.com.br/upload/mi/ch/michelangelopintor-cke.jpg)
-## Nascimento: 06/03/1475
-## Falecimento: 18/02/1564
+### Nascimento: 06/03/1475
+### Falecimento: 18/02/1564
 ### Obra 1 - David, 1501–1504. Galleria dell'Accademia, Florença
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/David_von_Michelangelo.jpg/250px-David_von_Michelangelo.jpg)
 ### Obra 2 - Retrato de Michelangelo, c, 1553. Museu Teyler, Haarlem
