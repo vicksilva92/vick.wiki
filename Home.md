@@ -13,3 +13,7 @@ Bem vindo às páginas dos artistas:
 [Pablo Picasso](https://github.com/leosbraga/puc_gerproj_w001/wiki/Pablo-Picasso)
 
 [Tarsila do Amaral](https://github.com/leosbraga/puc_gerproj_w001/wiki/Tarsila-do-Amaral)
+
+[Joan Miro](https://github.com/kalectos/PintandoSete/wiki/Joan-Mir%C3%B3)
+
+[Salvador Dali](https://github.com/kalectos/PintandoSete/wiki/Salvador-Dal%C3%AD)
